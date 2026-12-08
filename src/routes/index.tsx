@@ -1,8 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Briefing } from "@/components/briefing";
+import { AsiaStrategy } from "@/components/asia";
 
-export const Route = createFileRoute("/")({ component: Home });
-
-function Home() {
-  return <Briefing />;
-}
+export const Route = createFileRoute("/")({ component: AsiaStrategy });

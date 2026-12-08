@@ -1,27 +1,15 @@
-# Alphabet’s first Hong Kong dollar bonds
+# Raise HKD and SGD. Do not replace the dollar.
 
-FINA news · 12 November 2026 · Aa2 / AA+
+Asia credit strategy · December 2026 · about 6 minutes 40 seconds
 
-**Play the two-minute briefing (with narration):** [briefing.mp4](public/briefing.mp4)
+The dollar market is crowded by a speculative-grade refinancing wall and, more importantly for this decision, by hyperscaler investment-grade supply. Hong Kong dollars and Singapore dollars are a smart **sleeve**. They are not a substitute for the dollar book.
 
-[PDF of the charts](public/alphabet-hkd-brief.pdf)
+Demand is real. Alphabet’s 12 November debut raised about $3.8bn, covered about twice, and tightened 20–30bp. Liquidity is not the same thing: the Hong Kong dollar ten-year was only HK$1.5bn, and neither market can take the program Goldman sizes at $440bn globally next year.
 
-![HK$16bn print, 5.20% ten-year, +102bp versus MTR 2036](docs/00-header.png)
+- [Deck](public/asia-credit-deck.pdf) — 8 slides
+- [Report](public/asia-credit-report.pdf)
+- [Speaking script](public/asia-credit-script.pdf)
 
-![About US$3.8bn, HKD and SGD, and the Hong Kong dollar reoffer](docs/01.png)
+![Speculative-grade maturities beside this year’s hyperscaler investment-grade bonds](docs/asia-walls.png)
 
-![Alphabet yields versus MTR, Airport Authority and HK Electric](docs/02.png)
-
-![Initial price talk tightened 25 to 30 basis points](docs/03.png)
-
-![Most of the Hong Kong dollar size is in the two-year and five-year](docs/04.png)
-
-![Hong Kong dollar orders were about twice the print](docs/05.png)
-
-![The gap over one-month HIBOR is not locked](docs/06.png)
-
-![Debt is up and third-quarter capex exceeded operating cash flow](docs/07.png)
-
-![The yield pickup is the payment for duration](docs/08.png)
-
-Figures follow reported term sheets and secondary Hong Kong dollar indications around the launch. Duration moves on the last chart are approximate.
+Use HKD for two- and five-year paper, SGD when you want a long coupon, and dollars for size. Own the first high-grade local prints. Do not lever them against HIBOR. Fade the third copycat.
